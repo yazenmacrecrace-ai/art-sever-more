@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحات إشهارية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <h2>📢 Ads DZ</h2>
+    <div>
+        <a href="#home">الرئيسية</a>
+        <a href="#boards">اللوحات</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#contact">اتصل بنا</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<header id="home" class="hero">
+    <h1>أفضل لوحات إشهارية في الجزائر</h1>
+    <p>إعلانك يصل لآلاف العملاء يومياً</p>
+    <button onclick="scrollToSection()">ابدأ الآن</button>
+</header>
+
+<!-- Boards -->
+<section id="boards" class="container">
+    <h2>📍 مواقع اللوحات</h2>
+    <div class="images">
+        <img src="images.jpg">
+        <img src="233.png">
+    </div>
+</section>
+
+<!-- Countdown -->
+<div id="countdown">
+    ⏳ العرض ينتهي خلال: <span id="time"></span>
+</div>
+
+<!-- Pricing -->
+<section id="pricing" class="container">
+    <h2>💵 الأسعار</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>الباقة الأساسية</h3>
+            <p class="price">$35</p>
+            <p>7 أيام</p>
+            <button onclick="book('الباقة الأساسية')">احجز</button>
+        </div>
+
+        <div class="card popular">
+            <span class="badge">الأكثر طلباً</span>
+            <h3>الباقة المتوسطة</h3>
+            <p class="price">$90</p>
+            <p>14 يوم</p>
+            <button onclick="book('الباقة المتوسطة')">احجز</button>
+        </div>
+
+        <div class="card">
+            <h3>الباقة المميزة</h3>
+            <p class="price">$250</p>
+            <p>30 يوم</p>
+            <button onclick="book('الباقة المميزة')">احجز</button>
+        </div>
+
+    </div>
+</section>
+<section class="reviews">
+    <h2>⭐ آراء العملاء</h2>
+
+    <div class="card">
+        <p>"خدمة ممتازة ونتائج قوية 🔥"</p>
+        <h4>- محمد</h4>
+    </div>
+
+    <div class="card">
+        <p>"زادت مبيعاتي بعد الإعلان"</p>
+        <h4>- أحمد</h4>
+    </div>
+
+</section>
+<button onclick="book('استفسار')">احجز الآن عبر واتساب</button>
+
+<!-- Contact -->
+<section id="contact" class="container">
+    <h2>📞 تواصل معنا</h2>
+    <input type="text" placeholder="الاسم">
+    <input type="text" placeholder="رقم الهاتف">
+    <textarea placeholder="رسالتك"></textarea>
+    <button onclick="sendMsg()">إرسال</button>
+</section>
+<h3>📍 موقعنا</h3>
+<iframe 
+src="https://maps.google.com/maps?q=algeria&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%" height="300" style="border:0;">
+</iframe>
+<!-- زر واتساب -->
+<a href="#" class="whatsapp" onclick="book('استفسار عام')">💬</a>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
